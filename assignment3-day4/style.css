@@ -1,0 +1,292 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #243447;
+    background-color: #f3f6fc;
+    line-height: 1.5;
+}
+
+/* Header */
+.header {
+    background-color: #15375b;
+    color: white;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #ffc83d;
+    color: #15375b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo h3 {
+    font-size: 18px;
+}
+
+.logo p {
+    font-size: 10px;
+    color: #dce6f2;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #ffc83d;
+}
+
+/* Welcome Banner */
+.hero {
+    min-height: 250px;
+    background:
+        linear-gradient(rgba(12, 36, 65, 0.78),
+                        rgba(12, 36, 65, 0.78)),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 45px 20px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ffc83d;
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 10px 25px;
+    border-radius: 4px;
+}
+
+.hero-btn:hover {
+    background-color: #f0b91f;
+}
+
+/* Courses Section */
+.courses {
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.courses h2,
+.admission h2 {
+    font-size: 24px;
+    color: #15375b;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    background-color: white;
+    flex: 1 1 250px;
+    max-width: 350px;
+    padding: 22px 18px;
+    border-radius: 7px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    border-bottom: 3px solid #ffc83d;
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.course-card h3 {
+    font-size: 17px;
+    color: #15375b;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Admission Section */
+.admission {
+    background-color: #e8f0f8;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.admission-form {
+    background-color: white;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 22px;
+    border-radius: 7px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.admission-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.admission-form input,
+.admission-form select,
+.admission-form textarea {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.admission-form input:focus,
+.admission-form select:focus,
+.admission-form textarea:focus {
+    outline: none;
+    border-color: #15375b;
+}
+
+.admission-form textarea {
+    resize: vertical;
+}
+
+.admission-form button {
+    width: 100%;
+    padding: 11px;
+    background-color: #15375b;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admission-form button:hover {
+    background-color: #245580;
+}
+
+/* Footer */
+footer {
+    background-color: #15375b;
+    color: white;
+    text-align: center;
+    padding: 22px 15px 0;
+    font-size: 12px;
+}
+
+footer h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    margin-bottom: 4px;
+}
+
+.copyright {
+    margin-top: 15px;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 11px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+}
