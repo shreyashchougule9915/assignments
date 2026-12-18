@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | Sunbeam Institute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <input type="checkbox" id="no-bar" class="sr" />
+  <input type="checkbox" id="theme" class="sr" />
+
+  <div class="live">
+    <span class="live-tag">&#128226; LIVE UPDATES</span>
+    <div class="marquee">
+      <div class="track">
+        <a href="https://cdac.in/index.aspx?id=edu_acts_admission_booklet" target="_blank" rel="noopener noreferrer">Admission Booklet for February 2027 batch is available</a>
+        <span class="star">&#10022;</span>
+        <span>Next CDAC Batch Commencement: 25 February 2027</span>
+        <span class="star">&#10022;</span>
+        <span>C-CAT Application: 25 November 2026 to 29 December 2026</span>
+      </div>
+    </div>
+    <label for="no-bar" class="x-btn">&times;</label>
+  </div>
+
+  <header>
+    <a href="index.html" class="brand"><i></i><span>SUNBEAM<small>C-DAC ACTS ATC</small></span></a>
+    <input type="checkbox" id="nav-tg" class="sr" />
+    <label for="nav-tg" class="m-btn">Menu &#9776;</label>
+    <nav class="nav-box">
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="on">Register</a></li>
+      </ul>
+      <div class="nav-r">
+        <a href="tel:+918282829806">&#9742; +918282829806</a>
+        <label for="theme" class="t-btn" title="Toggle theme">&#9728;</label>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-box">
+      <aside class="auth-l">
+        <div>
+          <span class="hero-pill">REGISTER</span>
+          <h2>Sunbeam Institute of Information Technology</h2>
+          <p class="mt-1">Create your student account to register for upcoming Sunbeam batches.</p>
+        </div>
+        <p>Already registered? <a href="login.html">Login</a></p>
+      </aside>
+
+      <div class="auth-r">
+        <div class="tabs">
+          <a href="login.html">Login</a>
+          <a href="register.html" class="on">Register</a>
+        </div>
+        <h1>Register</h1>
+        <p class="mb-1">Fill in your details below.</p>
+
+        <form action="login.html" method="get">
+          <div class="f-grid">
+            <div class="fg"><label for="rn">Full Name *</label><input type="text" id="rn" name="full_name" placeholder="Your full name" required /></div>
+            <div class="fg"><label for="re">Email *</label><input type="email" id="re" name="email" placeholder="your@email.com" required /></div>
+            <div class="fg"><label for="rp">Phone *</label><input type="tel" id="rp" name="phone" placeholder="+91 XXXXX XXXXX" required /></div>
+            <div class="fg">
+              <label for="rc">Course *</label>
+              <select id="rc" name="course" required>
+                <option value="">Select a course</option>
+                <option value="pgcp-ac">PG Certificate Programme in Advanced Computing (PGCP-AC)</option>
+                <option value="pgcp-mc">Post Graduate Certificate Programme in Mobile Computing (PGCP-MC)</option>
+                <option value="pgcp-esd">Post Graduate Certificate Programme in Embedded Systems Design (PGCP-ESD)</option>
+                <option value="pgcp-bda">Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA)</option>
+                <option value="pgcp-itiss">Post Graduate Certificate Programme in IT Infrastructure, Systems and Security (PGCP-ITISS)</option>
+              </select>
+            </div>
+            <div class="fg"><label for="rpw">Password *</label><input type="password" id="rpw" name="password" placeholder="Min. 6 characters" minlength="6" required /></div>
+            <div class="fg"><label for="rcpw">Confirm Password *</label><input type="password" id="rcpw" name="confirm_password" placeholder="Re-enter password" minlength="6" required /></div>
+            <div class="fg full"><button type="submit" class="btn btn-b w-full">Register</button></div>
+          </div>
+        </form>
+
+        <p class="tc mt-1">Already have an account? <a href="login.html" class="link-b">Login</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="f-btm" style="border-top: none;">
+      <span>&copy; 2026 Sunbeam Institute. All rights reserved.</span>
+      <span>Designed with &#10084;&#65039; for future IT professionals</span>
+    </div>
+  </footer>
+</body>
+</html>

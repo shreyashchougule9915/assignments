@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Sunbeam Institute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <input type="checkbox" id="no-bar" class="sr" />
+  <input type="checkbox" id="theme" class="sr" />
+
+  <div class="live">
+    <span class="live-tag">&#128226; LIVE UPDATES</span>
+    <div class="marquee">
+      <div class="track">
+        <a href="https://cdac.in/index.aspx?id=edu_acts_admission_booklet" target="_blank" rel="noopener noreferrer">Admission Booklet for February 2027 batch is available</a>
+        <span class="star">&#10022;</span>
+        <span>Next CDAC Batch Commencement: 25 February 2027</span>
+        <span class="star">&#10022;</span>
+        <span>C-CAT Application: 25 November 2026 to 29 December 2026</span>
+      </div>
+    </div>
+    <label for="no-bar" class="x-btn">&times;</label>
+  </div>
+
+  <header>
+    <a href="index.html" class="brand"><i></i><span>SUNBEAM<small>C-DAC ACTS ATC</small></span></a>
+    <input type="checkbox" id="nav-tg" class="sr" />
+    <label for="nav-tg" class="m-btn">Menu &#9776;</label>
+    <nav class="nav-box">
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="on">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-r">
+        <a href="tel:+918282829806">&#9742; +918282829806</a>
+        <label for="theme" class="t-btn" title="Toggle theme">&#9728;</label>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-box">
+      <aside class="auth-l">
+        <div>
+          <span class="hero-pill">STUDENT PORTAL</span>
+          <h2>Sunbeam Institute of Information Technology</h2>
+          <p class="mt-1">Sign in with your registered email and password.</p>
+        </div>
+        <p>Email: <a href="mailto:siit@sunbeaminfo.com">siit@sunbeaminfo.com</a></p>
+      </aside>
+
+      <div class="auth-r">
+        <div class="tabs">
+          <a href="login.html" class="on">Login</a>
+          <a href="register.html">Register</a>
+        </div>
+        <h1>Login</h1>
+        <p class="mb-1">Enter your email and password below.</p>
+
+        <form action="index.html" method="get" class="stack">
+          <div class="fg"><label for="le">Email *</label><input type="email" id="le" name="email" placeholder="your@email.com" required /></div>
+          <div class="fg"><label for="lp">Password *</label><input type="password" id="lp" name="password" placeholder="Enter password" minlength="6" required /></div>
+          <div style="display: flex; justify-content: space-between; font-size: 0.85rem;">
+            <label style="display: flex; gap: 6px; align-items: center;">
+              <input type="checkbox" style="width: auto;" />
+              Remember me
+            </label>
+            <a href="contact.html" class="link-b">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-b w-full">Login</button>
+        </form>
+
+        <p class="tc mt-1">Don't have an account? <a href="register.html" class="link-b">Register</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="f-btm" style="border-top: none;">
+      <span>&copy; 2026 Sunbeam Institute. All rights reserved.</span>
+      <span>Designed with &#10084;&#65039; for future IT professionals</span>
+    </div>
+  </footer>
+</body>
+</html>
