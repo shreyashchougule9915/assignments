@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" aria-label="Counter Application">
+    <header class="card-header">
+      <svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="2" width="18" height="20" rx="3" fill="#2563eb" />
+        <rect x="6" y="5" width="12" height="4" rx="1" fill="#ffffff" />
+        <rect x="6" y="11" width="3" height="2.5" rx="0.6" fill="#ffffff" />
+        <rect x="10.5" y="11" width="3" height="2.5" rx="0.6" fill="#ffffff" />
+        <rect x="15" y="11" width="3" height="2.5" rx="0.6" fill="#ffffff" />
+        <rect x="6" y="15" width="3" height="2.5" rx="0.6" fill="#ffffff" />
+        <rect x="10.5" y="15" width="3" height="2.5" rx="0.6" fill="#ffffff" />
+        <rect x="15" y="15" width="3" height="2.5" rx="0.6" fill="#ffffff" />
+      </svg>
+      <h1>Counter Application</h1>
+    </header>
+
+    <div class="display-box">
+      <span id="counter" class="counter-value zero" aria-live="polite">0</span>
+    </div>
+
+    <div class="button-group">
+      <button type="button" id="decrementBtn" class="btn btn-decrement">
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" />
+        </svg>
+        Decrement
+      </button>
+
+      <button type="button" id="incrementBtn" class="btn btn-increment">
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" />
+        </svg>
+        Increment
+      </button>
+
+      <button type="button" id="resetBtn" class="btn btn-reset">
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M4 12a8 8 0 1 1 2.34 5.66M4 12V7m0 5h5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        Reset
+      </button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
