@@ -1,0 +1,23 @@
+{
+  "name": "assignment7-day8",
+  "version": "1.0.0",
+  "description": "Course Management System - MySQL CRUD Operations using Node.js and mysql2/promise",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "mysql2",
+    "crud",
+    "course-management-system"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.27.0"
+  }
+}
